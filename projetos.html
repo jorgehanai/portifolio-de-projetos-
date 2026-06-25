@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio Digital | Currículo</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/script.js"></script>
+</head>
+<body class="text-text-dark">
+
+<header class="navbar fixed top-0 w-full">
+    <nav class="container mx-auto px-4 py-3 flex justify-center md:justify-between items-center">
+        <div class="hidden md:block text-2xl font-bold text-secondary">Jorge Hanai</div>
+        <div class="flex space-x-2 md:space-x-8 overflow-x-auto whitespace-nowrap">
+            <a href="index.html#home" class="nav-link px-2 py-1 md:py-2 text-sm md:text-base transition duration-300 hover:text-primary">Início</a>
+            <a href="sobre.html#sobre" class="nav-link px-2 py-1 md:py-2 text-sm md:text-base transition duration-300 hover:text-primary">Sobre Mim</a>
+            <a href="projetos.html#projetos" class="nav-link px-2 py-1 md:py-2 text-sm md:text-base transition duration-300 hover:text-primary">Projetos</a>
+            <a href="competencias.html#competencias" class="nav-link px-2 py-1 md:py-2 text-sm md:text-base transition duration-300 hover:text-primary">Competências</a>
+            <a href="contato.html#contato" class="nav-link px-2 py-1 md:py-2 text-sm md:text-base transition duration-300 hover:text-primary">Contato Profissional</a>
+        </div>
+    </nav>
+</header>
+
+<main class="pt-20 container mx-auto px-4">
+  <h1 class="text-3xl font-bold text-center mb-8 text-secondary">Meus Projetos</h1>
+  
+  <div class="grid md:grid-cols-3 gap-6">
+    <!-- Card 1 -->
+    <div 
+      onclick="window.location.href='projeto1.html'"
+      class="cursor-pointer bg-white shadow-lg rounded-2xl p-4 hover:shadow-2xl transition-transform hover:scale-105"
+    >
+      <h2 class="text-xl font-semibold text-secondary"> PROJETO 1: SIGA</h2>
+      <p class="text-sm text-gray-600 mt-2">ATUALIZAÇÃO DE INTERFACE DO SISTEMA ACADÊMICO</p>
+    </div>
+
+    <!-- Card 2 -->
+    <div 
+      onclick="window.location.href='projeto2.html'"
+      class="cursor-pointer bg-white shadow-lg rounded-2xl p-4 hover:shadow-2xl transition-transform hover:scale-105"
+    >
+      <h2 class="text-xl font-semibold text-secondary">PROJETO 2: SISTEMA EM LINGUAGEM C</h2>
+      <p class="text-sm text-gray-600 mt-2">sistema de manipulação de pilhas e filas em C.</p>
+    </div>
+
+     <!-- Card 3 -->
+    <div 
+      onclick="window.location.href='projeto3.html'"
+      class="cursor-pointer bg-white shadow-lg rounded-2xl p-4 hover:shadow-2xl transition-transform hover:scale-105"
+    >
+      <h2 class="text-xl font-semibold text-secondary">PROJETO 3: LOCADORA DE VEICULOS</h2>
+      <p class="text-sm text-gray-600 mt-2">Sistema de locação de veículos utilizando java</p>
+    </div>
+
+    <!-- Card 4 -->
+    <div 
+      onclick="window.location.href='projeto4.html'"
+      class="cursor-pointer bg-white shadow-lg rounded-2xl p-4 hover:shadow-2xl transition-transform hover:scale-105"
+    >
+      <h2 class="text-xl font-semibold text-secondary">PROJETO 4: AGENDA TELEFONICA </h2>
+      <p class="text-sm text-gray-600 mt-2">Aplicação de agenda telefonica voltada a dispositivos moveis</p>
+    </div>
+
+     <!-- Card 5 -->
+    <div 
+      onclick="window.location.href='projeto5.html'"
+      class="cursor-pointer bg-white shadow-lg rounded-2xl p-4 hover:shadow-2xl transition-transform hover:scale-105"
+    >
+      <h2 class="text-xl font-semibold text-secondary">PROJETO 5: CRUD PRODUTO E FORNECEDORES</h2>
+      <p class="text-sm text-gray-600 mt-2">Aplicação de sistema crud de produtos e fornecedores em php</p>
+    </div>
+
+  </div>
+</main>
+
+
+<footer class="bg-secondary text-white py-6 mt-12">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center md:items-start gap-8">
+
+        <!-- Coluna 1 - Fatec -->
+        <div class="flex flex-col items-center">
+            <img
+                src="assets/logo fatec.jpg"
+                alt="Logo Fatec Lins"
+                class="h-20 mb-2"
+            >
+
+            <a
+                href="https://www.fateclins.edu.br/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-sm underline hover:text-gray-300"
+            >
+                Site da Instituição
+            </a>
+        </div>
+
+        <!-- Coluna 2 - Localização -->
+        <div class="text-center">
+            <div class="flex items-center justify-center gap-2 mb-2">
+                <span class="text-xl">📍</span>
+                <h3 class="font-semibold text-lg">
+                    Fatec Lins - Prof. Antônio Seabra
+                </h3>
+            </div>
+
+            <p class="text-sm">
+                Estrada Mário Covas Júnior, Km 1
+            </p>
+
+            <p class="text-sm">
+                Vila Guararapes - Lins/SP
+            </p>
+
+            <p class="text-sm">
+                CEP 16403-025
+            </p>
+        </div>
+
+        <!-- Coluna 3 - Autor -->
+        <div class="text-center md:text-right">
+            <h3 class="font-semibold text-lg">
+                Desenvolvedor
+            </h3>
+
+            <p class="text-sm">
+                Jorge Hanai
+            </p>
+
+            <p class="text-sm">
+                Portfólio de TCC
+            </p>
+
+            <p class="text-sm">
+                2025
+            </p>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>
